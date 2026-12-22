@@ -489,7 +489,7 @@ $('#gtOk').onclick=()=>licApply($('#gtKey').value,$('#gtRes'));
 $('#gtTry').onclick=()=>{if(trialLeft()===-1)lsS('kp_trial',Date.now());licUI()};
 licInit();
 // ---------- แจ้งเตือนอัปเดต ----------
-const UPDATE_URL='';/* ใส่ที่อยู่ไฟล์ version.json ที่นี่ เช่น https://raw.githubusercontent.com/ชื่อคุณ/ชื่อโปรเจกต์/main/version.json (ว่าง = ปิดการแจ้งเตือน) */
+const UPDATE_URL='https://raw.githubusercontent.com/simachai/karaoke-wipe/main/version.json';/* ใส่ที่อยู่ไฟล์ version.json ที่นี่ เช่น https://raw.githubusercontent.com/ชื่อคุณ/ชื่อโปรเจกต์/main/version.json (ว่าง = ปิดการแจ้งเตือน) */
 let updInfo=null;
 const verNum=v=>String(v||'').replace(/[^0-9.]/g,'').split('.').map(x=>+x||0);
 const verGt=(a,b)=>{a=verNum(a);b=verNum(b);for(let i=0;i<Math.max(a.length,b.length);i++){const x=a[i]||0,y=b[i]||0;if(x!==y)return x>y}return false};
