@@ -3,7 +3,7 @@
   "version": "1.1.12",
   "description": "โปรแกรมทำปาดเนื้อร้องคาราโอเกะ",
   "main": "desktop/main.js",
-  "author": "ใส่ชื่อของคุณ",
+  "author": "POKUN",
   "scripts": {
     "start": "electron .",
     "build": "electron-builder --win --publish never"
