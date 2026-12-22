@@ -1,0 +1,19 @@
+# สร้างไฟล์ติดตั้ง .exe อัตโนมัติบน GitHub เมื่อมีการติดแท็กเวอร์ชัน เช่น v1.1.12
+name: build-windows
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install
+      - run: npm run build
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.exe
